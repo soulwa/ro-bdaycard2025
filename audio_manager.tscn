@@ -1,0 +1,28 @@
+[gd_scene load_steps=7 format=3 uid="uid://cd674plfb4h8l"]
+
+[ext_resource type="Script" uid="uid://cay387bdbx61e" path="res://audio_manager.gd" id="1_nhx87"]
+[ext_resource type="AudioStream" uid="uid://bxvx0b82f8kkt" path="res://Audio/012. Home (UNDERTALE Soundtrack) - Toby Fox [0UkRqMFMZic].wav" id="2_l2k84"]
+[ext_resource type="AudioStream" uid="uid://bn81w76tbw7t0" path="res://Audio/hbd.wav" id="3_l55mp"]
+[ext_resource type="AudioStream" uid="uid://l8r3la35654j" path="res://Audio/footstep3.wav" id="4_v0gdi"]
+[ext_resource type="AudioStream" uid="uid://cwegr8h6etcwj" path="res://Audio/voice1.wav" id="5_7fh0q"]
+
+[sub_resource type="AudioStreamRandomizer" id="AudioStreamRandomizer_iotsf"]
+random_pitch = 1.1
+streams_count = 1
+stream_0/stream = ExtResource("4_v0gdi")
+
+[node name="AudioManager" type="Node"]
+script = ExtResource("1_nhx87")
+
+[node name="HomeUT" type="AudioStreamPlayer" parent="."]
+stream = ExtResource("2_l2k84")
+
+[node name="HappyBirthday" type="AudioStreamPlayer" parent="."]
+stream = ExtResource("3_l55mp")
+
+[node name="Footstep" type="AudioStreamPlayer" parent="."]
+stream = SubResource("AudioStreamRandomizer_iotsf")
+volume_db = -10.0
+
+[node name="Voice1" type="AudioStreamPlayer" parent="."]
+stream = ExtResource("5_7fh0q")

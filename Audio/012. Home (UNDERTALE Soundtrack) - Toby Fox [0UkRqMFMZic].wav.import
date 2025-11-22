@@ -1,0 +1,24 @@
+[remap]
+
+importer="wav"
+type="AudioStreamWAV"
+uid="uid://bxvx0b82f8kkt"
+path="res://.godot/imported/012. Home (UNDERTALE Soundtrack) - Toby Fox [0UkRqMFMZic].wav-449cefab5b9744b83707dff20bffec31.sample"
+
+[deps]
+
+source_file="res://Audio/012. Home (UNDERTALE Soundtrack) - Toby Fox [0UkRqMFMZic].wav"
+dest_files=["res://.godot/imported/012. Home (UNDERTALE Soundtrack) - Toby Fox [0UkRqMFMZic].wav-449cefab5b9744b83707dff20bffec31.sample"]
+
+[params]
+
+force/8_bit=false
+force/mono=false
+force/max_rate=false
+force/max_rate_hz=44100
+edit/trim=false
+edit/normalize=false
+edit/loop_mode=2
+edit/loop_begin=0
+edit/loop_end=-1
+compress/mode=2

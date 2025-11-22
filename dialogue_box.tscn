@@ -1,0 +1,63 @@
+[gd_scene load_steps=6 format=3 uid="uid://b841wmrnwh7yr"]
+
+[ext_resource type="FontFile" uid="uid://bx7k3roygct13" path="res://Caveat-VariableFont_wght.ttf" id="1_senjy"]
+[ext_resource type="Script" uid="uid://wpwdt2fsj4ci" path="res://dialogue_label.gd" id="2_758ep"]
+
+[sub_resource type="StyleBoxEmpty" id="StyleBoxEmpty_ih0mi"]
+
+[sub_resource type="StyleBoxEmpty" id="StyleBoxEmpty_6lewv"]
+
+[sub_resource type="StyleBoxEmpty" id="StyleBoxEmpty_tvsrp"]
+
+[node name="Textbox" type="Control"]
+clip_contents = true
+custom_minimum_size = Vector2(1024, 1024)
+layout_mode = 3
+anchors_preset = 0
+offset_right = 1024.0
+offset_bottom = 1024.0
+
+[node name="DialogueLabel" type="RichTextLabel" parent="."]
+custom_minimum_size = Vector2(1024, 1024)
+layout_mode = 1
+offset_right = 1024.0
+offset_bottom = 1024.0
+theme_override_colors/default_color = Color(0, 0, 0, 1)
+theme_override_fonts/normal_font = ExtResource("1_senjy")
+theme_override_font_sizes/normal_font_size = 64
+text = "controls:
+arrow keys to move
+z, x, or space to interact"
+scroll_active = false
+script = ExtResource("2_758ep")
+time_between_characters = 0.03
+
+[node name="WishBox" type="LineEdit" parent="."]
+unique_name_in_owner = true
+custom_minimum_size = Vector2(300, 300)
+layout_mode = 1
+anchors_preset = 8
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+offset_left = -200.0
+offset_top = -200.0
+offset_right = 200.0
+offset_bottom = 100.0
+grow_horizontal = 2
+grow_vertical = 2
+theme_override_colors/font_color = Color(0, 0, 0, 1)
+theme_override_colors/font_placeholder_color = Color(0.21176471, 0.21176471, 0.21176471, 1)
+theme_override_colors/caret_color = Color(0, 0, 0, 1)
+theme_override_fonts/font = ExtResource("1_senjy")
+theme_override_font_sizes/font_size = 64
+theme_override_styles/normal = SubResource("StyleBoxEmpty_ih0mi")
+theme_override_styles/read_only = SubResource("StyleBoxEmpty_6lewv")
+theme_override_styles/focus = SubResource("StyleBoxEmpty_tvsrp")
+placeholder_text = "enter your wish"
+editable = false
+caret_blink = true
+secret = true
+
+[connection signal="text_submitted" from="WishBox" to="DialogueLabel" method="_on_wish_submitted"]

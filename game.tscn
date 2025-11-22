@@ -1,0 +1,654 @@
+[gd_scene load_steps=59 format=3 uid="uid://dtrp8so8r6lg8"]
+
+[ext_resource type="Script" uid="uid://bi4wwkh8f5upx" path="res://player.gd" id="1_feb5d"]
+[ext_resource type="Texture2D" uid="uid://cn4ivi0i7eeya" path="res://Sprites/bg_and_shadows.png" id="1_iotsf"]
+[ext_resource type="Texture2D" uid="uid://bretqdwyjach" path="res://Sprites/candie.png" id="2_ryrav"]
+[ext_resource type="Texture2D" uid="uid://bpk5fbn5gwm0c" path="res://Sprites/table.png" id="3_215e1"]
+[ext_resource type="Script" uid="uid://ccf4m5qsa5416" path="res://npc.gd" id="3_eow3j"]
+[ext_resource type="Texture2D" uid="uid://bk73rmg7yi26c" path="res://Sprites/anahi.png" id="4_j5wjh"]
+[ext_resource type="Texture2D" uid="uid://chimgkiiplme" path="res://Sprites/george.png" id="6_hve3p"]
+[ext_resource type="Texture2D" uid="uid://c55ypnsuv8ljm" path="res://Sprites/mikey.png" id="7_iotsf"]
+[ext_resource type="Texture2D" uid="uid://66rnxex60da7" path="res://Sprites/matilda.png" id="7_mfdv2"]
+[ext_resource type="Texture2D" uid="uid://diagdsswnotde" path="res://Sprites/vince_bowl.png" id="9_rvswv"]
+[ext_resource type="Texture2D" uid="uid://dlktgp2w0l50x" path="res://Sprites/nick.png" id="10_f1jbl"]
+[ext_resource type="Texture2D" uid="uid://c1jbad6d0014k" path="res://Sprites/couch.png" id="13_lc2xo"]
+[ext_resource type="Texture2D" uid="uid://bgernfenhev0l" path="res://Sprites/cake_real.png" id="13_rvswv"]
+[ext_resource type="Texture2D" uid="uid://blspir0xf5i14" path="res://Sprites/grody.png" id="14_boyg6"]
+[ext_resource type="Texture2D" uid="uid://b2xfww7fqe71r" path="res://Sprites/stool.png" id="15_7sc4i"]
+[ext_resource type="Texture2D" uid="uid://bhk8bdql3w1fp" path="res://Sprites/sam.png" id="15_e36ub"]
+[ext_resource type="Texture2D" uid="uid://dk7ue1lt60op7" path="res://Sprites/ro.png" id="15_rvswv"]
+[ext_resource type="Texture2D" uid="uid://bmwnxmwwrwsop" path="res://Sprites/tvcabinet.png" id="16_80cx4"]
+[ext_resource type="Texture2D" uid="uid://bd2jkuyc0pcat" path="res://Sprites/javi.png" id="16_qhcbd"]
+[ext_resource type="Texture2D" uid="uid://cohgrg1f8dte2" path="res://Sprites/tv.png" id="17_e8heu"]
+[ext_resource type="Script" uid="uid://bmc72fpflb2fj" path="res://candles.gd" id="18_rvswv"]
+[ext_resource type="Script" uid="uid://isuuuxolsaxd" path="res://string_lights.gd" id="19_boyg6"]
+[ext_resource type="Texture2D" uid="uid://bgnp0rm3sumvk" path="res://Sprites/tvshadow.png" id="21_hb5m1"]
+[ext_resource type="Texture2D" uid="uid://cuvr2iyqxbgun" path="res://Sprites/border.png" id="22_x5p1p"]
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_e36ub"]
+size = Vector2(85.00008, 92.99994)
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_i2p71"]
+size = Vector2(32, 10)
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_x5p1p"]
+size = Vector2(42, 23.5)
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_xa8c5"]
+size = Vector2(19.5, 7)
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_dhpj7"]
+size = Vector2(52, 31.8125)
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_36jdj"]
+size = Vector2(32, 13.5)
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_eow3j"]
+size = Vector2(70.28125, 50.25)
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_mfdv2"]
+size = Vector2(67, 41)
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_vaj68"]
+size = Vector2(88, 76)
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_5b14r"]
+size = Vector2(32, 25)
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_f1jbl"]
+size = Vector2(86.666626, 95.25)
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_qhcbd"]
+size = Vector2(72.99998, 47.865402)
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_bnpwn"]
+size = Vector2(37, 19)
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_hb5m1"]
+size = Vector2(75, 89.75)
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_xfvwf"]
+size = Vector2(28, 19)
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_mwb40"]
+size = Vector2(16, 10)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_boyg6"]
+atlas = ExtResource("15_rvswv")
+region = Rect2(0, 0, 64, 64)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_e36ub"]
+atlas = ExtResource("15_rvswv")
+region = Rect2(0, 0, 64, 64)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_hb5m1"]
+atlas = ExtResource("15_rvswv")
+region = Rect2(0, 64, 64, 64)
+
+[sub_resource type="SpriteFrames" id="SpriteFrames_fc0e3"]
+animations = [{
+"frames": [{
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_boyg6")
+}],
+"loop": true,
+"name": &"idle",
+"speed": 5.0
+}, {
+"frames": [{
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_e36ub")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_hb5m1")
+}],
+"loop": true,
+"name": &"walk",
+"speed": 10.0
+}]
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_lc2xo"]
+size = Vector2(622, 117)
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_215e1"]
+size = Vector2(122, 102)
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_7sc4i"]
+size = Vector2(246, 31)
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_80cx4"]
+size = Vector2(78, 75)
+
+[sub_resource type="CircleShape2D" id="CircleShape2D_mfdv2"]
+radius = 64.0
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_boyg6"]
+size = Vector2(17, 126)
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_e8heu"]
+size = Vector2(1158, 37)
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_rvswv"]
+size = Vector2(38, 487)
+
+[sub_resource type="Gradient" id="Gradient_e8heu"]
+offsets = PackedFloat32Array(0, 0.98784196, 1)
+colors = PackedColorArray(0.85490197, 0.85490197, 0, 1, 0.05456823, 0.05456823, 0, 1, 0, 0, 0, 1)
+
+[sub_resource type="GradientTexture2D" id="GradientTexture2D_rvswv"]
+gradient = SubResource("Gradient_e8heu")
+width = 192
+height = 192
+fill = 1
+fill_from = Vector2(0.5, 0.5)
+fill_to = Vector2(0.21937323, 0.3048433)
+
+[sub_resource type="Gradient" id="Gradient_rvswv"]
+offsets = PackedFloat32Array(0, 0.98784196, 1)
+colors = PackedColorArray(1, 0.26054472, 0.13599843, 1, 0.05456823, 0.05456823, 0, 1, 0, 0, 0, 1)
+
+[sub_resource type="GradientTexture2D" id="GradientTexture2D_boyg6"]
+gradient = SubResource("Gradient_rvswv")
+width = 192
+height = 192
+fill = 1
+fill_from = Vector2(0.5, 0.5)
+fill_to = Vector2(0.21937323, 0.3048433)
+
+[sub_resource type="Gradient" id="Gradient_boyg6"]
+colors = PackedColorArray(0.9843137, 0.8745098, 0.4862745, 1, 0, 0, 0, 1)
+
+[sub_resource type="GradientTexture2D" id="GradientTexture2D_e36ub"]
+gradient = SubResource("Gradient_boyg6")
+width = 128
+height = 128
+fill = 1
+fill_from = Vector2(0.5, 0.5)
+fill_to = Vector2(0.75213677, 0.24216524)
+
+[node name="Apartment" type="Node2D"]
+y_sort_enabled = true
+
+[node name="CanvasLayer" type="CanvasLayer" parent="."]
+
+[node name="BgAndShadows" type="Sprite2D" parent="."]
+modulate = Color(0.7607843, 0.7607843, 0.7607843, 1)
+z_index = -2
+y_sort_enabled = true
+texture_filter = 1
+position = Vector2(480, 360)
+scale = Vector2(2, 2)
+texture = ExtResource("1_iotsf")
+
+[node name="Couch" type="Sprite2D" parent="."]
+modulate = Color(0.92156863, 0.92156863, 0.92156863, 1)
+z_index = -1
+y_sort_enabled = true
+texture_filter = 1
+position = Vector2(480, 360)
+scale = Vector2(2, 2)
+texture = ExtResource("13_lc2xo")
+
+[node name="Table" type="Sprite2D" parent="."]
+modulate = Color(0.92156863, 0.92156863, 0.92156863, 1)
+y_sort_enabled = true
+texture_filter = 1
+position = Vector2(480, 360)
+scale = Vector2(2, 2)
+texture = ExtResource("3_215e1")
+
+[node name="Stool" type="Sprite2D" parent="."]
+modulate = Color(0.92156863, 0.92156863, 0.92156863, 1)
+z_index = -1
+y_sort_enabled = true
+texture_filter = 1
+position = Vector2(852, 344)
+scale = Vector2(2, 2)
+texture = ExtResource("15_7sc4i")
+
+[node name="Tvcabinet" type="Sprite2D" parent="."]
+modulate = Color(0.92156863, 0.92156863, 0.92156863, 1)
+y_sort_enabled = true
+texture_filter = 1
+position = Vector2(793, 673)
+scale = Vector2(1.5, 1.5)
+texture = ExtResource("16_80cx4")
+
+[node name="Mikey" type="Sprite2D" parent="."]
+y_sort_enabled = true
+texture_filter = 1
+position = Vector2(623, 497)
+texture = ExtResource("7_iotsf")
+script = ExtResource("3_eow3j")
+interact_text = "talk to Mikey"
+dialogue_lines = Array[String](["Hi ro!! happy happy birthday and hope it's a great one!", "The past year of our friendship has been funny because its been characterized by \"we should text each other more!!!\" and \"we should hang out more!!!\" and I hope you know that still remains true,", "I do miss you and miss having you around the apartment (both dav and lawn) and miss how well we connected as close friends.", "but i do not think it's too late!", "Even though you're going to nyc soon, i want to spend this next few months spending time with you and learning where you are at with life and interests and where you want to be.", "I will miss you greatly, but reevaluating your life and making unexpected left turns and bold choices is part of what i find so inspiring about you,", "and i'm so happy that you're getting to make a move that aligns with what you want to do and will cheer you every step of the way", "(also, one of my favorite memories ever in nyc was when you visited and we missed the Surf Curse concert and took edibles and ate cookies on the Staten Island ferry)", "(once you move im sure we'll have much more late night nyc adventures)", "and yeah i will be better about reaching out to you and hope we can hang out again soon, love you lots and happy birthday once again ❤️"])
+
+[node name="TalkRadius" type="Area2D" parent="Mikey"]
+position = Vector2(-5.086263e-05, 23.333332)
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="Mikey/TalkRadius"]
+position = Vector2(0.8331909, -19.833344)
+shape = SubResource("RectangleShape2D_e36ub")
+
+[node name="StaticBody2D" type="StaticBody2D" parent="Mikey"]
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="Mikey/StaticBody2D"]
+position = Vector2(1, 28)
+shape = SubResource("RectangleShape2D_i2p71")
+
+[node name="Candie" type="Sprite2D" parent="."]
+y_sort_enabled = true
+texture_filter = 1
+position = Vector2(318, 380)
+scale = Vector2(2, 2)
+texture = ExtResource("2_ryrav")
+script = ExtResource("3_eow3j")
+interact_text = "talk to Candie"
+dialogue_lines = Array[String](["Happy birthday Ro!! Cheers to another year of being awesome friends!!", "I’m not gonna lie, it’s definitely been a rough 2025 and I was really struggling to hang out with people in the beginning of this year.", "But I’m glad we see each other more often now!", "I know this is silly but sometimes I feel like I’m the only one questioning life because I live so far away and I’m so detached from other people.", "But when you share how you’ve been feeling and what you’ve been doing with me, it makes me feel a lot better knowing that it’s just a rough period overall for everyone.", "I also really appreciate how open you are to share how you’re feeling; it’s something I definitely need to work on and you remind me of that.", "Hearing how you work so hard is motivating — it’s really cool to see you chase your dreams and pursue a career in something you enjoy.", "Whether you end up in New York or the west coast or abroad, I’ll definitely come visit! ", "I might go back to China this year, but just with my dad’s girlfriend (and not my dad lol). If we get to visit Sichuan or Chongqing I’ll bring back the spiciest snacks they have <3
+", "~ Candice"])
+
+[node name="TalkRadius" type="Area2D" parent="Candie"]
+position = Vector2(0, 16)
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="Candie/TalkRadius"]
+position = Vector2(1.5, -6.25)
+shape = SubResource("RectangleShape2D_x5p1p")
+
+[node name="StaticBody2D" type="StaticBody2D" parent="Candie"]
+position = Vector2(-1.5, -16)
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="Candie/StaticBody2D"]
+position = Vector2(0.75, 26.5)
+shape = SubResource("RectangleShape2D_xa8c5")
+
+[node name="Javi" type="Sprite2D" parent="."]
+y_sort_enabled = true
+texture_filter = 1
+position = Vector2(328, 668)
+scale = Vector2(2, 2)
+texture = ExtResource("16_qhcbd")
+script = ExtResource("3_eow3j")
+interact_text = "talk to Javi"
+dialogue_lines = Array[String](["happy birthday Ro!!! ", "i am very glad that you exist and i have really enjoyed having you around as part of my boston universe and as a farrington roomie.", "i am confident your singular ambition will lead you to great places beyond our small city.", "i'll be rooting for you! :)"])
+
+[node name="TalkRadius" type="Area2D" parent="Javi"]
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="Javi/TalkRadius"]
+position = Vector2(-0.5, 9.40625)
+shape = SubResource("RectangleShape2D_dhpj7")
+
+[node name="StaticBody2D" type="StaticBody2D" parent="Javi"]
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="Javi/StaticBody2D"]
+position = Vector2(0.5, 12.25)
+shape = SubResource("RectangleShape2D_36jdj")
+
+[node name="Nick" type="Sprite2D" parent="."]
+y_sort_enabled = true
+texture_filter = 1
+position = Vector2(36, 448)
+scale = Vector2(2, 2)
+texture = ExtResource("10_f1jbl")
+script = ExtResource("3_eow3j")
+interact_text = "talk to Nick"
+dialogue_lines = Array[String](["Hey Ro! Happy Birthday!", "It's been crazy seeing your projects and goals grow and change over this past year.", " It's really inspiring to me because I personally don't really know where my life is going, and I'm sure you don't either, but you always do things regardless of how scary they seem.", "\"You can't move forward if you don't walk\" and you WALK.
+", "You walk and grow and learn and I love hearing what you've been up to every time we catch up (however infrequent it may be).", "Just because we're not hanging out in the same crowds doesn't mean I don't admire you.", "Enjoy your birthday big dog!!!"])
+
+[node name="TalkRadius" type="Area2D" parent="Nick"]
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="Nick/TalkRadius"]
+position = Vector2(0, 0.5)
+shape = SubResource("RectangleShape2D_eow3j")
+
+[node name="StaticBody2D" type="StaticBody2D" parent="Nick"]
+position = Vector2(0, 0.5)
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="Nick/StaticBody2D"]
+position = Vector2(0.5, 12.25)
+shape = SubResource("RectangleShape2D_36jdj")
+
+[node name="George" type="Sprite2D" parent="."]
+y_sort_enabled = true
+texture_filter = 1
+position = Vector2(72, 235)
+scale = Vector2(2, 2)
+texture = ExtResource("6_hve3p")
+script = ExtResource("3_eow3j")
+interact_text = "talk to George"
+dialogue_lines = Array[String](["Happy birthday Ro! Wow! It's been 3 years since we met.", "You've accomplished a lot since then.", "I've always admired your drive & focus to pursue what you're passionate about.", " I have a lot to thank you for - I met Vince at your birthday 2 years ago - and working on fl1x has been really formative.", "Wishing you the best for your next steps. Would love to visit you in NY one day."])
+
+[node name="TalkRadius" type="Area2D" parent="George"]
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="George/TalkRadius"]
+position = Vector2(0.5, 41.5)
+shape = SubResource("RectangleShape2D_mfdv2")
+
+[node name="Anahi" type="Sprite2D" parent="."]
+y_sort_enabled = true
+texture_filter = 1
+position = Vector2(188, 480)
+texture = ExtResource("4_j5wjh")
+script = ExtResource("3_eow3j")
+interact_text = "talk to Anahi"
+dialogue_lines = Array[String](["happy birthday baby …. shawty…. sexy… roommate .", "wow this year rly flew didn’t it shawty.", "but we’ve watch you accomplish so much and we’re eternally proud of you,,, my dearest bae.", "you have saved me a million times over and i will always love you a million times over <3", "here’s to your #23 years and the beauty of your existence. #a sober cheers to you my love !!!!!!!!!!"])
+
+[node name="TalkRadius" type="Area2D" parent="Anahi"]
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="Anahi/TalkRadius"]
+position = Vector2(4, 32)
+shape = SubResource("RectangleShape2D_vaj68")
+
+[node name="StaticBody2D" type="StaticBody2D" parent="Anahi"]
+position = Vector2(-3, 0)
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="Anahi/StaticBody2D"]
+position = Vector2(1, 20.5)
+shape = SubResource("RectangleShape2D_5b14r")
+
+[node name="Vince" type="Sprite2D" parent="."]
+y_sort_enabled = true
+texture_filter = 1
+position = Vector2(852, 303)
+scale = Vector2(1.5, 1.5)
+texture = ExtResource("9_rvswv")
+script = ExtResource("3_eow3j")
+interact_text = "talk to Vince"
+dialogue_lines = Array[String](["Happy birthday Ro!!", "You are so special to me + I feel so lucky to have been your friend for years now.", "You inspire me + fascinate me + I love that we’re creating things together now (projects, but also a community + a lasting friendship).", "I am really truly honored to witness your growth/change/pursuit of goals this year + I hope this next year is just as full + meaningful + exciting.", "I love u + I’m proud of u always!!"])
+
+[node name="TalkRadius" type="Area2D" parent="Vince"]
+position = Vector2(0, 76)
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="Vince/TalkRadius"]
+position = Vector2(0.666687, -55.625)
+shape = SubResource("RectangleShape2D_f1jbl")
+
+[node name="Matilda" type="Sprite2D" parent="."]
+y_sort_enabled = true
+texture_filter = 1
+position = Vector2(675, 365)
+texture = ExtResource("7_mfdv2")
+script = ExtResource("3_eow3j")
+interact_text = "talk to Matilda"
+dialogue_lines = Array[String](["how wonderful it is to age.
+", "today is ur age day. ", "happy age day.", "im glad im here to age with u"])
+
+[node name="TalkRadius" type="Area2D" parent="Matilda"]
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="Matilda/TalkRadius"]
+position = Vector2(-0.5, 30.067291)
+shape = SubResource("RectangleShape2D_qhcbd")
+
+[node name="StaticBody2D" type="StaticBody2D" parent="Matilda"]
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="Matilda/StaticBody2D"]
+position = Vector2(-0.5, 27.5)
+shape = SubResource("RectangleShape2D_bnpwn")
+
+[node name="Celine" type="Sprite2D" parent="."]
+y_sort_enabled = true
+texture_filter = 1
+position = Vector2(120, 666)
+scale = Vector2(2, 2)
+texture = ExtResource("14_boyg6")
+script = ExtResource("3_eow3j")
+interact_text = "talk to Celine"
+dialogue_lines = Array[String](["hi ro… cool to see u here in our virtual living room
+i hope u like it in here!!
+", "i am always so grateful to have a friend like u in my life you have always been a very inspiring presence,, genuinely always appreciate our conversations in the kitchen hehe", "sad to know its ur last bday in boston but excited for all of the beautiful things waiting for u in ur next place… happy birthday!!!"])
+
+[node name="TalkRadius" type="Area2D" parent="Celine"]
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="Celine/TalkRadius"]
+position = Vector2(2.5, 0)
+shape = SubResource("RectangleShape2D_eow3j")
+
+[node name="StaticBody2D" type="StaticBody2D" parent="Celine"]
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="Celine/StaticBody2D"]
+position = Vector2(0.5, 12.25)
+shape = SubResource("RectangleShape2D_36jdj")
+
+[node name="Cake" type="Sprite2D" parent="."]
+z_index = 1
+y_sort_enabled = true
+texture_filter = 1
+position = Vector2(495, 458)
+texture = ExtResource("13_rvswv")
+script = ExtResource("3_eow3j")
+interact_text = "blow out candles"
+cake_alt_interact_text = "eat some cake"
+dialogue_lines = Array[String](["Okay! Here goes...", "[prompt] what do you wish for?", "I see...", "that's a good wish!", "I'll remember this one!", "And with the desire in your heart...", "and all of your friends around you...", "I'm sure we can make it come true."])
+is_cake = true
+cake_not_ready_dialogue = Array[String](["Make sure you talk to everyone first!", "Then, you can blow out the candles."])
+already_made_wish_and_cake_not_ready_dialogue = Array[String](["Make sure you talk to everyone first!", "It looks like you already made a wish.", "But, you can come back to the cake when you're done to finish experiencing the card."])
+already_made_wish_dialogue = Array[String](["I hope your wish is coming true..."])
+
+[node name="TalkRadius" type="Area2D" parent="Cake"]
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="Cake/TalkRadius"]
+position = Vector2(0.5, -29.125)
+shape = SubResource("RectangleShape2D_hb5m1")
+
+[node name="Sam" type="Sprite2D" parent="."]
+y_sort_enabled = true
+texture_filter = 1
+position = Vector2(502, 544)
+texture = ExtResource("15_e36ub")
+script = ExtResource("3_eow3j")
+interact_text = "talk to Sam"
+dialogue_lines = Array[String](["this is sam."])
+
+[node name="TalkRadius" type="Area2D" parent="Sam"]
+position = Vector2(0, 25)
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="Sam/TalkRadius"]
+shape = SubResource("RectangleShape2D_eow3j")
+
+[node name="StaticBody2D" type="StaticBody2D" parent="Sam"]
+position = Vector2(3, 3)
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="Sam/StaticBody2D"]
+position = Vector2(0, 22.5)
+shape = SubResource("RectangleShape2D_xfvwf")
+
+[node name="Player" type="CharacterBody2D" parent="."]
+position = Vector2(495, 391)
+motion_mode = 1
+script = ExtResource("1_feb5d")
+speed = 100
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="Player"]
+position = Vector2(-1, 30)
+shape = SubResource("RectangleShape2D_mwb40")
+
+[node name="AnimatedSprite2D" type="AnimatedSprite2D" parent="Player"]
+y_sort_enabled = true
+texture_filter = 1
+sprite_frames = SubResource("SpriteFrames_fc0e3")
+animation = &"idle"
+
+[node name="Collision" type="Node2D" parent="."]
+position = Vector2(1062, 190)
+
+[node name="CouchBack" type="StaticBody2D" parent="Collision"]
+position = Vector2(-906, 89)
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="Collision/CouchBack"]
+position = Vector2(306, 48.5)
+shape = SubResource("RectangleShape2D_lc2xo")
+
+[node name="CouchSide" type="StaticBody2D" parent="Collision"]
+position = Vector2(85, 146)
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="Collision/CouchSide"]
+position = Vector2(-935, 104)
+shape = SubResource("RectangleShape2D_215e1")
+
+[node name="TVConsole" type="StaticBody2D" parent="Collision"]
+position = Vector2(-507, 310)
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="Collision/TVConsole"]
+position = Vector2(238, 193)
+shape = SubResource("RectangleShape2D_7sc4i")
+
+[node name="Stool" type="StaticBody2D" parent="Collision"]
+position = Vector2(-571, 109)
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="Collision/Stool"]
+position = Vector2(361, 44.5)
+shape = SubResource("RectangleShape2D_80cx4")
+
+[node name="Table" type="StaticBody2D" parent="Collision"]
+position = Vector2(-571, 305)
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="Collision/Table"]
+position = Vector2(-14, 3)
+shape = SubResource("CircleShape2D_mfdv2")
+
+[node name="Table2" type="StaticBody2D" parent="Collision"]
+position = Vector2(-531, 305)
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="Collision/Table2"]
+position = Vector2(-14, 3)
+shape = SubResource("CircleShape2D_mfdv2")
+
+[node name="Table3" type="StaticBody2D" parent="Collision"]
+position = Vector2(-541, 302)
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="Collision/Table3"]
+position = Vector2(-25, 6)
+shape = SubResource("RectangleShape2D_boyg6")
+
+[node name="PlayAreaBack" type="StaticBody2D" parent="Collision"]
+position = Vector2(-734, 116)
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="Collision/PlayAreaBack"]
+position = Vector2(151, -3)
+shape = SubResource("RectangleShape2D_e8heu")
+
+[node name="PlayAreaFront" type="StaticBody2D" parent="Collision"]
+position = Vector2(-1001, 551)
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="Collision/PlayAreaFront"]
+position = Vector2(418, -15)
+shape = SubResource("RectangleShape2D_e8heu")
+
+[node name="PlayAreaLeft" type="StaticBody2D" parent="Collision"]
+position = Vector2(-46, 208)
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="Collision/PlayAreaLeft"]
+position = Vector2(-1022, 114)
+shape = SubResource("RectangleShape2D_rvswv")
+
+[node name="PlayAreaRight" type="StaticBody2D" parent="Collision"]
+position = Vector2(472, 209)
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="Collision/PlayAreaRight"]
+position = Vector2(-571, 113)
+shape = SubResource("RectangleShape2D_rvswv")
+
+[node name="Tv" type="Sprite2D" parent="."]
+z_index = 1
+texture_filter = 1
+position = Vector2(570, 442.00003)
+scale = Vector2(1.5, 1.5)
+texture = ExtResource("17_e8heu")
+
+[node name="Candle1" type="PointLight2D" parent="."]
+process_mode = 3
+position = Vector2(487, 448)
+texture = SubResource("GradientTexture2D_rvswv")
+script = ExtResource("18_rvswv")
+COLOR_WOBBLE = 0.4
+
+[node name="Candle2" type="PointLight2D" parent="."]
+process_mode = 3
+position = Vector2(504, 449)
+texture = SubResource("GradientTexture2D_boyg6")
+script = ExtResource("18_rvswv")
+COLOR_WOBBLE = 0.4
+
+[node name="StringLights" type="Node2D" parent="."]
+process_mode = 3
+script = ExtResource("19_boyg6")
+on_energy = 1.0
+off_energy = 0.0
+period = 6.0
+fade_sharpness = 1.0
+
+[node name="PointLight2D" type="PointLight2D" parent="StringLights"]
+position = Vector2(32, 59)
+texture = SubResource("GradientTexture2D_e36ub")
+
+[node name="PointLight2D2" type="PointLight2D" parent="StringLights"]
+position = Vector2(136, 77)
+texture = SubResource("GradientTexture2D_e36ub")
+
+[node name="PointLight2D3" type="PointLight2D" parent="StringLights"]
+position = Vector2(236, 64)
+texture = SubResource("GradientTexture2D_e36ub")
+
+[node name="PointLight2D4" type="PointLight2D" parent="StringLights"]
+position = Vector2(338, 68)
+texture = SubResource("GradientTexture2D_e36ub")
+
+[node name="PointLight2D5" type="PointLight2D" parent="StringLights"]
+position = Vector2(423, 80)
+texture = SubResource("GradientTexture2D_e36ub")
+
+[node name="PointLight2D6" type="PointLight2D" parent="StringLights"]
+position = Vector2(511, 89)
+texture = SubResource("GradientTexture2D_e36ub")
+
+[node name="PointLight2D7" type="PointLight2D" parent="StringLights"]
+position = Vector2(600, 69)
+texture = SubResource("GradientTexture2D_e36ub")
+
+[node name="PointLight2D8" type="PointLight2D" parent="StringLights"]
+position = Vector2(691, 62)
+texture = SubResource("GradientTexture2D_e36ub")
+
+[node name="PointLight2D9" type="PointLight2D" parent="StringLights"]
+position = Vector2(800, 73)
+texture = SubResource("GradientTexture2D_e36ub")
+
+[node name="PointLight2D10" type="PointLight2D" parent="StringLights"]
+position = Vector2(907, 81)
+texture = SubResource("GradientTexture2D_e36ub")
+
+[node name="Tvshadow" type="Sprite2D" parent="."]
+texture_filter = 1
+position = Vector2(572, 445.00003)
+scale = Vector2(1.5, 1.5)
+texture = ExtResource("21_hb5m1")
+
+[node name="Border" type="Sprite2D" parent="."]
+light_mask = 0
+z_index = 30
+texture_filter = 1
+position = Vector2(480, 359)
+scale = Vector2(2, 2)
+texture = ExtResource("22_x5p1p")
+
+[connection signal="body_entered" from="Mikey/TalkRadius" to="Mikey" method="_on_talk_radius_entered"]
+[connection signal="body_exited" from="Mikey/TalkRadius" to="Mikey" method="_on_talk_radius_exited"]
+[connection signal="body_entered" from="Candie/TalkRadius" to="Candie" method="_on_talk_radius_entered"]
+[connection signal="body_exited" from="Candie/TalkRadius" to="Candie" method="_on_talk_radius_exited"]
+[connection signal="body_entered" from="Javi/TalkRadius" to="Javi" method="_on_talk_radius_entered"]
+[connection signal="body_exited" from="Javi/TalkRadius" to="Javi" method="_on_talk_radius_exited"]
+[connection signal="body_entered" from="Nick/TalkRadius" to="Nick" method="_on_talk_radius_entered"]
+[connection signal="body_exited" from="Nick/TalkRadius" to="Nick" method="_on_talk_radius_exited"]
+[connection signal="body_entered" from="George/TalkRadius" to="George" method="_on_talk_radius_entered"]
+[connection signal="body_exited" from="George/TalkRadius" to="George" method="_on_talk_radius_exited"]
+[connection signal="body_entered" from="Anahi/TalkRadius" to="Anahi" method="_on_talk_radius_entered"]
+[connection signal="body_exited" from="Anahi/TalkRadius" to="Anahi" method="_on_talk_radius_exited"]
+[connection signal="body_entered" from="Vince/TalkRadius" to="Vince" method="_on_talk_radius_entered"]
+[connection signal="body_exited" from="Vince/TalkRadius" to="Vince" method="_on_talk_radius_exited"]
+[connection signal="body_entered" from="Matilda/TalkRadius" to="Matilda" method="_on_talk_radius_entered"]
+[connection signal="body_exited" from="Matilda/TalkRadius" to="Matilda" method="_on_talk_radius_exited"]
+[connection signal="body_entered" from="Celine/TalkRadius" to="Celine" method="_on_talk_radius_entered"]
+[connection signal="body_exited" from="Celine/TalkRadius" to="Celine" method="_on_talk_radius_exited"]
+[connection signal="body_entered" from="Cake/TalkRadius" to="Cake" method="_on_talk_radius_entered"]
+[connection signal="body_exited" from="Cake/TalkRadius" to="Cake" method="_on_talk_radius_exited"]
+[connection signal="body_entered" from="Sam/TalkRadius" to="Sam" method="_on_talk_radius_entered"]
+[connection signal="body_exited" from="Sam/TalkRadius" to="Sam" method="_on_talk_radius_exited"]

@@ -1,0 +1,243 @@
+[gd_scene load_steps=16 format=3 uid="uid://hy8005nd8nqw"]
+
+[ext_resource type="Script" uid="uid://ba87ldgev3c77" path="res://main.gd" id="1_fxs24"]
+[ext_resource type="PackedScene" uid="uid://dtrp8so8r6lg8" path="res://game.tscn" id="1_sk41h"]
+
+[sub_resource type="ProceduralSkyMaterial" id="ProceduralSkyMaterial_sk41h"]
+sky_horizon_color = Color(0.66224277, 0.6717428, 0.6867428, 1)
+ground_horizon_color = Color(0.66224277, 0.6717428, 0.6867428, 1)
+
+[sub_resource type="Sky" id="Sky_fxs24"]
+sky_material = SubResource("ProceduralSkyMaterial_sk41h")
+
+[sub_resource type="Environment" id="Environment_pmjbp"]
+background_mode = 2
+sky = SubResource("Sky_fxs24")
+tonemap_mode = 2
+
+[sub_resource type="PlaneMesh" id="PlaneMesh_fxs24"]
+size = Vector2(2, 3)
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_sk41h"]
+cull_mode = 2
+
+[sub_resource type="PlaneMesh" id="PlaneMesh_sk41h"]
+size = Vector2(2, 3)
+
+[sub_resource type="PlaneMesh" id="PlaneMesh_pmjbp"]
+size = Vector2(1.333, 1)
+
+[sub_resource type="ViewportTexture" id="ViewportTexture_sk41h"]
+viewport_path = NodePath("GameViewport")
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_fxs24"]
+resource_local_to_scene = true
+albedo_texture = SubResource("ViewportTexture_sk41h")
+
+[sub_resource type="Animation" id="Animation_pmjbp"]
+length = 0.001
+tracks/0/type = "value"
+tracks/0/imported = false
+tracks/0/enabled = true
+tracks/0/path = NodePath("CardRoot/CardFront:rotation:y")
+tracks/0/interp = 1
+tracks/0/loop_wrap = true
+tracks/0/keys = {
+"times": PackedFloat32Array(0),
+"transitions": PackedFloat32Array(1),
+"update": 1,
+"values": [0.0]
+}
+tracks/1/type = "value"
+tracks/1/imported = false
+tracks/1/enabled = true
+tracks/1/path = NodePath("Camera3D:position")
+tracks/1/interp = 1
+tracks/1/loop_wrap = true
+tracks/1/keys = {
+"times": PackedFloat32Array(0),
+"transitions": PackedFloat32Array(1),
+"update": 0,
+"values": [Vector3(-0.65914655, 2.1059804, 2.0534794)]
+}
+tracks/2/type = "value"
+tracks/2/imported = false
+tracks/2/enabled = true
+tracks/2/path = NodePath("Camera3D:rotation")
+tracks/2/interp = 1
+tracks/2/loop_wrap = true
+tracks/2/keys = {
+"times": PackedFloat32Array(0),
+"transitions": PackedFloat32Array(1),
+"update": 0,
+"values": [Vector3(-0.89514786, -0.16675808, 0.07588829)]
+}
+tracks/3/type = "value"
+tracks/3/imported = false
+tracks/3/enabled = true
+tracks/3/path = NodePath("Camera3D:fov")
+tracks/3/interp = 1
+tracks/3/loop_wrap = true
+tracks/3/keys = {
+"times": PackedFloat32Array(0),
+"transitions": PackedFloat32Array(1),
+"update": 0,
+"values": [75.0]
+}
+
+[sub_resource type="Animation" id="Animation_fxs24"]
+resource_name = "close_card"
+length = 3.0
+tracks/0/type = "value"
+tracks/0/imported = false
+tracks/0/enabled = true
+tracks/0/path = NodePath("Camera3D:position")
+tracks/0/interp = 1
+tracks/0/loop_wrap = true
+tracks/0/keys = {
+"times": PackedFloat32Array(0, 3),
+"transitions": PackedFloat32Array(1, 1),
+"update": 0,
+"values": [Vector3(-0.034, 1.696, 0.608), Vector3(-0.65914655, 2.1059804, 2.0534794)]
+}
+tracks/1/type = "value"
+tracks/1/imported = false
+tracks/1/enabled = true
+tracks/1/path = NodePath("Camera3D:rotation")
+tracks/1/interp = 1
+tracks/1/loop_wrap = true
+tracks/1/keys = {
+"times": PackedFloat32Array(0, 3),
+"transitions": PackedFloat32Array(1, 1),
+"update": 0,
+"values": [Vector3(-1.3561208, -0.0034906585, 0), Vector3(-0.89514786, -0.16675808, 0.07588829)]
+}
+tracks/2/type = "value"
+tracks/2/imported = false
+tracks/2/enabled = true
+tracks/2/path = NodePath("Camera3D:fov")
+tracks/2/interp = 1
+tracks/2/loop_wrap = true
+tracks/2/keys = {
+"times": PackedFloat32Array(0, 3),
+"transitions": PackedFloat32Array(1, 1),
+"update": 0,
+"values": [58.0, 75.0]
+}
+tracks/3/type = "value"
+tracks/3/imported = false
+tracks/3/enabled = true
+tracks/3/path = NodePath("CardRoot/CardFront:rotation_degrees:z")
+tracks/3/interp = 1
+tracks/3/loop_wrap = true
+tracks/3/keys = {
+"times": PackedFloat32Array(0, 3),
+"transitions": PackedFloat32Array(3.2490094, 0.57434887),
+"update": 0,
+"values": [150.0, 0.0]
+}
+
+[sub_resource type="Animation" id="Animation_sk41h"]
+resource_name = "open_card"
+length = 3.0
+tracks/0/type = "value"
+tracks/0/imported = false
+tracks/0/enabled = true
+tracks/0/path = NodePath("CardRoot/CardFront:rotation_degrees:z")
+tracks/0/interp = 2
+tracks/0/loop_wrap = true
+tracks/0/keys = {
+"times": PackedFloat32Array(0, 1.5333333),
+"transitions": PackedFloat32Array(0.57434887, 3.2490094),
+"update": 0,
+"values": [0.0, 150.0]
+}
+tracks/1/type = "value"
+tracks/1/imported = false
+tracks/1/enabled = true
+tracks/1/path = NodePath("Camera3D:position")
+tracks/1/interp = 2
+tracks/1/loop_wrap = true
+tracks/1/keys = {
+"times": PackedFloat32Array(0, 1.5),
+"transitions": PackedFloat32Array(1, 1),
+"update": 0,
+"values": [Vector3(-0.65914655, 2.1059804, 2.0534794), Vector3(-0.034, 1.696, 0.608)]
+}
+tracks/2/type = "value"
+tracks/2/imported = false
+tracks/2/enabled = true
+tracks/2/path = NodePath("Camera3D:rotation")
+tracks/2/interp = 2
+tracks/2/loop_wrap = true
+tracks/2/keys = {
+"times": PackedFloat32Array(0, 1.5),
+"transitions": PackedFloat32Array(1, 1),
+"update": 0,
+"values": [Vector3(-0.89514786, -0.16675808, 0.07588829), Vector3(-1.3561208, -0.0034906585, 0)]
+}
+tracks/3/type = "value"
+tracks/3/imported = false
+tracks/3/enabled = true
+tracks/3/path = NodePath("Camera3D:fov")
+tracks/3/interp = 2
+tracks/3/loop_wrap = true
+tracks/3/keys = {
+"times": PackedFloat32Array(0, 1.5),
+"transitions": PackedFloat32Array(1, 1),
+"update": 0,
+"values": [75.0, 58.0]
+}
+
+[sub_resource type="AnimationLibrary" id="AnimationLibrary_pmjbp"]
+_data = {
+&"RESET": SubResource("Animation_pmjbp"),
+&"close_card": SubResource("Animation_fxs24"),
+&"open_card": SubResource("Animation_sk41h")
+}
+
+[node name="MainRoot" type="Node3D"]
+script = ExtResource("1_fxs24")
+
+[node name="WorldEnvironment" type="WorldEnvironment" parent="."]
+environment = SubResource("Environment_pmjbp")
+
+[node name="DirectionalLight3D" type="DirectionalLight3D" parent="."]
+transform = Transform3D(-0.8660254, -0.43301278, 0.25, 0, 0.49999997, 0.86602545, -0.50000006, 0.75, -0.43301266, 0, 0, 0)
+shadow_enabled = true
+
+[node name="Camera3D" type="Camera3D" parent="."]
+transform = Transform3D(0.99310946, 0.05438281, -0.10380839, 0.047415257, 0.62360346, 0.7803016, 0.107170254, -0.77984697, 0.61672795, -0.65914655, 2.1059804, 2.0534794)
+
+[node name="GameViewport" type="SubViewport" parent="."]
+disable_3d = true
+size = Vector2i(320, 240)
+
+[node name="Apartment" parent="GameViewport" instance=ExtResource("1_sk41h")]
+
+[node name="CardRoot" type="Node3D" parent="."]
+
+[node name="CardFront" type="Node3D" parent="CardRoot"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -1, 0, 0)
+
+[node name="MeshInstance3D" type="MeshInstance3D" parent="CardRoot/CardFront"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 1, 0.003, 0)
+mesh = SubResource("PlaneMesh_fxs24")
+skeleton = NodePath("../../..")
+surface_material_override/0 = SubResource("StandardMaterial3D_sk41h")
+
+[node name="CardBack" type="Node3D" parent="CardRoot"]
+
+[node name="MeshInstance3D" type="MeshInstance3D" parent="CardRoot/CardBack"]
+mesh = SubResource("PlaneMesh_sk41h")
+skeleton = NodePath("../../..")
+
+[node name="InnerScreenMesh" type="MeshInstance3D" parent="CardRoot/CardBack"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.001, 0)
+mesh = SubResource("PlaneMesh_pmjbp")
+surface_material_override/0 = SubResource("StandardMaterial3D_fxs24")
+
+[node name="AnimationPlayer" type="AnimationPlayer" parent="."]
+libraries = {
+&"": SubResource("AnimationLibrary_pmjbp")
+}
